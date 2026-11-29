@@ -209,7 +209,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .float img { border-radius: 9px; }
 .float b { color: var(--green-700); }
 .float--a { top: 16%; left: -6%; transform: rotate(-4deg); }
-.float--b { bottom: 6%; right: -6%; transform: rotate(3deg); }
+.float--b { bottom: -1%; right: -6%; transform: rotate(3deg); }
 
 /* ---------- replace strip ---------- */
 .replace { background: var(--navy); color: #fff; }
