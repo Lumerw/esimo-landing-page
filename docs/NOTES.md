@@ -11,7 +11,7 @@
 3. **Key benefits:** a bento grid covering eSIM data, calls, second number, 24/7 support and the eSIMoney club, each card with one concrete proof.
 4. **Competitive comparison:** eSIMo is highlighted and its winning rows (calls, number) come first. Rows where all providers match are shown honestly. Summary row, then starting prices, with a source footnote.
 5. **How it works:** 3 steps that lower the perceived effort.
-6. **CTA:** App Store and Google Play buttons plus a web fallback.
+6. **CTA:** the official App Store and Google Play badges (current artwork from Apple's and Google's badge guidelines) plus a web fallback.
 7. **FAQ:** native `<details>` that answers the last objections.
 
 ## Motion & micro-interactions

@@ -320,13 +320,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .cta p { margin-top: 18px; max-width: 32em; font-size: 18px; color: rgba(255, 255, 255, .9); }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .store {
-  display: inline-flex; align-items: center; gap: 12px; height: 60px; padding: 0 22px 0 18px;
-  border-radius: 16px; background: var(--navy); color: #fff; text-decoration: none; font-weight: 800; font-size: 19px; line-height: 1.05;
+  display: inline-flex; border-radius: 10px; line-height: 0;
   transition: transform .25s ease, box-shadow .25s ease;
 }
-.store:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(11, 26, 38, .24); }
-.store svg { width: 26px; height: 26px; fill: #fff; }
-.store small { display: block; font-size: 11px; font-weight: 600; opacity: .8; }
+.store:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(11, 26, 38, .28); }
+.store img { display: block; height: 56px; width: auto; }
 .cta__link { display: inline-block; margin-top: 20px; font-weight: 700; color: #fff; text-underline-offset: 4px; }
 .cta__mascot { position: relative; display: flex; justify-content: center; }
 .cta__mascot img { width: min(260px, 100%); filter: drop-shadow(0 30px 40px rgba(11, 31, 51, .4)); transform: rotate(8deg); }
@@ -425,7 +423,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .compare table { min-width: 640px; }
   .compare tbody th { white-space: normal; min-width: 128px; box-shadow: 6px 0 12px -8px rgba(11, 31, 51, .25); }
 
-  .store { flex: 1 1 160px; justify-content: center; }
+  .stores { gap: 8px; }
+  .store img { height: 40px; }
   .footer__inner { flex-direction: column; text-align: center; padding-bottom: 104px; }
 
   /* sticky thumb-zone CTA */
